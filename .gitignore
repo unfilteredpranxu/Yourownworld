@@ -1,3 +1,5 @@
 target/
 ios/.build/
 *.ipa
+assets_src/
+ios/xtool/
