@@ -1,0 +1,11 @@
+[package]
+name = "yourownworld-ffi"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+world-core = { path = "../world-core" }
+mc-export = { path = "../mc-export" }
